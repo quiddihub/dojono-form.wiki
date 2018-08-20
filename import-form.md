@@ -26,6 +26,51 @@ here we can see that the html file that contains the form is now linked to the m
     <input type="tel" name="mobile">
     <input type="text" name="validation_01" value="">
     <input type="text" name="validation_02" value="">
-     </form>`
+     </form>
+
+`
+
+For the import to work properly, we need to implement some JavaScript. This will be near the end of the page and will set up the file we will be importing from, as well as the  form id that we are calling as well as where the form will be implemented. An example of this can be seen below:
+
+`
+     <script>
+    //selects the import to be implemented
+    var link = document.querySelector('link[rel="import"]'); 
+    //selects the flexyForm class
+    var el = link.import.querySelector('#flexyForm');
+    //clones the element into formContainer div
+    document.querySelector('#formContainer').appendChild(el);
+
+    </script>
+
+`
+
+The header will contain the progress bar, this will show the user how much progress they made. An example of how the header will look like will be seen below can be seen below:
+
+`
+ <header style="display: none;">
+      <div class="container">
+        <p class="progress-meter-text">Flexy Finance</p>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress" role="progressbar" tabindex="0" aria-valuenow="20" aria-valuemin="0" aria-valuetext="25 percent" aria-valuemax="100">
+          <span class="progress-meter"></span>
+        </div>
+        <div class="progress-meter-info">
+          <div>
+            <p id="progress-percent" class="progress-meter-text"></p>
+          </div>
+          <div>
+            <p id="progress-step" class="progress-meter-text"></p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+
+`
+
+
+
  
  
