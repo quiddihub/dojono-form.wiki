@@ -1,10 +1,10 @@
 If the user wishes to import just the form whilst the main page contains the progress bar, they can use this option. For the import to work we will need to declare a <link rel="import">, similar to the one below:
 
- <link rel="import" href="formimport.html">
-
+ ` <link rel="import" href="formimport.html"> `
 here we can see that the html file that contains the form is now linked to the main page. The form is set into it's own form which has a ID which will allow us to call it later when we implement using JavaScript. An example of how the form looks like on it's own can be seen below:
 
-`<form id="flexyForm" novalidate>
+`
+  <form id="flexyForm" novalidate>
   <div class="validation-container">
     <input type="hidden" name="_key" value="">
     <input type="hidden" name="_ga_cookie" value="">
