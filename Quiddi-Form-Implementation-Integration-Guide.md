@@ -8,7 +8,7 @@ This document is currently on version 0.1 and can be subjected to potential chan
 
 # Products:
 
-They are five ways to implement the form onto a site page, they are:
+They are multiple ways to implement the form onto a site page, they are:
 
 1) embedded form - which calls the form from a separate html file and embeds it into the main page as a html import
 
@@ -18,7 +18,9 @@ They are five ways to implement the form onto a site page, they are:
 
 4) embedded progress bar - which calls the progress bar from a separate form and embed it into the whilst having the form placed into the main file. 
 
-5) Iframe form - which calls the form from a separate html fileand then loads it into the Iframe form (this option will not work on all browsers).
+5) Iframe form with progress bar - which calls a form contain a progress bar from a separate html file and then loads it into the Iframe form (this option will not work on all browsers).
+
+6) Iframe form without progress bar - which calls a form without a progress bar from a separate html file and then loads it into the Iframe form (this option will not work on all browsers).
 
 Please be aware that most of these forms will need to have JavaScript implemented to allow the form and the progress bar to be implemented on the main page.
 
@@ -164,9 +166,9 @@ For the progress bar to be called properly, we must again use JavaScript to have
     </script>
 `
 
-# Iframe form: 
+# Iframe form (with progress bar): 
 
-This version of the form sets up an Iframe that will call the frame and then place it into the main page. For this to be achieved a separate file must be created which stores the form and progress bar itself. This form will be called through an Iframe tag. An example can be seen below: 
+This version of the form sets up an Iframe that will call the form as well as the progress bar from a separate html file and then place it into the main page. For this to be achieved a separate file must be created which stores the form and progress bar itself. This form will be called through an Iframe tag. An example can be seen below: 
 
 `
 
@@ -182,5 +184,22 @@ As Iframe's are not supported by certain browser (specifically the oracle browse
 
 `
 
-This is the simplest option if the site only want to embed the form in a quick and easy way.
+This is one of the most simple option if the site only want to embed the form in a quick and easy way.
 
+# Iframe form (with progress bar): 
+
+This version of the the Iframe is exactly the same as above. However the main difference is that this form contains no progress bar. To implement this type of form you would need to follow the same steps as the form above, however the main difference would be changing the link that embedded into the Iframe that would hold the form. An example can be seen below.
+
+``  <iframe src="form_without_header.html" align="center" frameborder="0" scrolling="no" onload="Resize(this)" >
+``
+
+Again as IFrames are not supported by all browsers a warning message should appear, An example of this can be seen below:
+
+`
+
+    <!--message that will alert the user that the iframe cannot load-->
+    <p>Your browser does not support iframes.</p>
+
+`
+ 
+This is one of the most simple option if the site only want to embed the form in a quick and easy way.
