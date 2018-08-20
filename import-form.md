@@ -35,7 +35,9 @@ here we can see that the html file that contains the form is now linked to the m
 For the import to work properly, we need to implement some JavaScript. This will be near the end of the page and will set up the file we will be importing from, as well as the  form id that we are calling as well as where the form will be implemented. An example of this can be seen below:
 
 `
-     <script>
+    
+
+    <script>
 
     //selects the import to be implemented
     
