@@ -8,14 +8,23 @@ here we can see that the html file that contains the form is now linked to the m
 `
 
   <form id="flexyForm" novalidate>
+
   <div class="validation-container">
+
     <input type="hidden" name="_key" value="">
+   
     <input type="hidden" name="_ga_cookie" value="">
+    
     <input type="hidden" name="_ga_code" value="UA-103972296-2">
+    
     <input type="hidden" name="_redirect" value="loan-processing.html">
+    
     <input type="hidden" name="_decline_path" value="http://qc1.link/decline-flexy">
+    
     <input type="hidden" name="_failure_redirect" value="http://qc1.link/decline-flexy">
+   
     <input type="hidden" name="_affiliate_id" value="Quiddi_091">
+  
     <input type="hidden" name="_affiliate_sub_id" value="">
     <input type="hidden" name="_site_domain" value="flexyfinance.co.uk">
     <input type="hidden" name="_accept_location" value="application-success.html">
