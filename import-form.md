@@ -1,6 +1,8 @@
 If the user wishes to import just the form whilst the main page contains the progress bar, they can use this option. For the import to work we will need to declare a <link rel="import">, similar to the one below:
 
  ` <link rel="import" href="formimport.html"> `
+
+
 here we can see that the html file that contains the form is now linked to the main page. The form is set into it's own form which has a ID which will allow us to call it later when we implement using JavaScript. An example of how the form looks like on it's own can be seen below:
 
 `
@@ -26,7 +28,7 @@ here we can see that the html file that contains the form is now linked to the m
     <input type="tel" name="mobile">
     <input type="text" name="validation_01" value="">
     <input type="text" name="validation_02" value="">
-     </form>
+    </form>
 
 `
 
@@ -34,11 +36,18 @@ For the import to work properly, we need to implement some JavaScript. This will
 
 `
      <script>
+
     //selects the import to be implemented
+    
     var link = document.querySelector('link[rel="import"]'); 
+    
     //selects the flexyForm class
+    
     var el = link.import.querySelector('#flexyForm');
+    
+    
     //clones the element into formContainer div
+    
     document.querySelector('#formContainer').appendChild(el);
 
     </script>
