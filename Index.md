@@ -33,4 +33,4 @@
 
 [manifest json file](https://github.com/quiddihub/dojono-form/blob/master/assets/img/manifest.json)
 
-[https://github.com/quiddihub/dojono-form/blob/master/assets/img/norton-ssl.svg](norton-ssl file)
+(https://github.com/quiddihub/dojono-form/blob/master/assets/img/norton-ssl.svg)[norton-ssl file]
