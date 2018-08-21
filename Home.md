@@ -1,4 +1,4 @@
-Welcome to the dojono-form wiki, in this wiki you will see how to implement the multiple types of the dojono-forms. This repo is fr use to implement the multiple types of dojono forms, links to all files can be seen below as well as a link to the technical guide
+Welcome to the dojono-form wiki, in this wiki you will show you how to implement the multiple types of the dojono-forms. This repo is for use to implement the multiple types of dojono forms, links to all files can be seen below as well as a link to the technical guide on how to embedded the multiple types of forms
 
 Index:
 
