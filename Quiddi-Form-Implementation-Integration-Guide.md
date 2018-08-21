@@ -26,8 +26,8 @@ Please be aware that all the embedded forms will need to have JavaScript impleme
 
 The IFrame options will need to have two files, one in which contains both the form and the progress bar. While one will only contain the form with the progress bar removed.
  
-4) [IFrame form with progress bar](https://github.com/quiddihub/dojono-form/wiki/IFrame-form-with-progress-bar) - this option will call the form (as well as the progress bar) from a seperate file and then implement it into a IFrame on the main page.
+1) [IFrame form with progress bar](https://github.com/quiddihub/dojono-form/wiki/IFrame-form-with-progress-bar) - this option will call the form (as well as the progress bar) from a seperate file and then implement it into a IFrame on the main page.
 
-5) [IFrame form without progress bar](https://github.com/quiddihub/dojono-form/wiki/IFrame-form-without-progress-bar) - this option will call a form (which has the progress bar removed) from a separate form and then implement it into a IFrame on the main page . 
+2) [IFrame form without progress bar](https://github.com/quiddihub/dojono-form/wiki/IFrame-form-without-progress-bar) - this option will call a form (which has the progress bar removed) from a separate form and then implement it into a IFrame on the main page . 
 
 
