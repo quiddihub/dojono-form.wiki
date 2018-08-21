@@ -1,12 +1,17 @@
-If the user wishes to embed the form and progress bar in a simple manner they can use the Iframe which contains the form and progress bar file, this calls the form and progress bar and embeds into an Iframe.
+This version of the form sets up an Iframe that will call the form as well as the progress bar from a separate html file and then place it into the main page. For this to be achieved a separate file must be created which stores the form and progress bar itself. This form will be called through an Iframe tag. An example can be seen below:
 
-For this to work the Iframe must be linked to the form, similar to the example seen below:
+``
+<iframe src="formV2.html" align="center" frameborder="0" scrolling="no" onload="Resize(this)" >
 
-`<iframe src="form_that_contains_progress_bar.html" align="center" frameborder="0" scrolling="no" onload="Resize(this)" >`
+``
+As Iframe's are not supported by certain browser (specifically the oracle browser) , you might want to write a message that would alert the user that the Iframe can not be loaded due to their browser, this can be done by implementing the following line just below the Iframe
+
+``
+
+<!--message that will alert the user that the iframe cannot load-->
+
+<p>Your browser does not support iframes.</p>
 
 
-Users should be aware that Iframe's will not work in all browsers. If this is the case a warning message should appear that alerts the user, something similar to the one below. 
-
-`<p>Your browser does not support iframes.</p> `
-
+``
  
