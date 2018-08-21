@@ -2,7 +2,7 @@
 
 [Embedded form without progress bar](https://github.com/quiddihub/dojono-form/blob/master/flexyform/embedded_form_without_progress_bar.html)
 
-[form and progress bar ](https://github.com/quiddihub/dojono-form/blob/master/flexyform/form_and_progress_bar.html)
+[form and progress bar}(https://github.com/quiddihub/dojono-form/blob/master/flexyform/form_and_progress_bar.html)
 
 [form that contains progress bar](https://github.com/quiddihub/dojono-form/blob/master/flexyform/form_that_contains_progress_bar.html)
 
