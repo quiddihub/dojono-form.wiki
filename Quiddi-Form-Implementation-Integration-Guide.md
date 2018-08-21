@@ -16,7 +16,7 @@ They are multiple ways to implement the form onto a site page, they are:
 
 3) [embedded form and  embedded progress bar](https://github.com/quiddihub/dojono-form/wiki/imported-form-and-progress-bar) - which calls both the embedded form and progress bar from a separate file and embeds it into the main page 
 
-4) [https://github.com/quiddihub/dojono-form/wiki/IFrame-form-with-progress-bar](Iframe form with progress bar) - which calls a form contain a progress bar from a separate html file and then loads it into the Iframe form (this option will not work on all browsers).
+4) [IFrame form with progress bar](https://github.com/quiddihub/dojono-form/wiki/IFrame-form-with-progress-bar) - which calls a form contain a progress bar from a separate html file and then loads it into the Iframe form (this option will not work on all browsers).
 
 5) [IFrame form without progress bar](https://github.com/quiddihub/dojono-form/wiki/IFrame-form-without-progress-bar) - which calls a form without a progress bar from a separate html file and then loads it into the Iframe form (this option will not work on all browsers).
 
