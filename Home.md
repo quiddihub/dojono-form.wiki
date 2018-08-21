@@ -3,3 +3,5 @@ Welcome to the dojono-form wiki, this wiki will show affiliates how to implement
 Index:
 
 [Quidi form implementation guide](https://github.com/quiddihub/dojono-form/wiki/Quiddi-Form-Implementation-Integration-Guide)
+
+[import form](https://github.com/quiddihub/dojono-form/wiki/import-form)
