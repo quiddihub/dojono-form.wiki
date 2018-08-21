@@ -2,6 +2,8 @@ Welcome to the dojono-form wiki, in this wiki you will see how to implement the 
 
 Index:
 
+[Quidi form implementation guide](https://github.com/quiddihub/dojono-form/wiki/Quiddi-Form-Implementation-Integration-Guide)
+
 [Embedded form with progress bar](https://github.com/quiddihub/dojono-form/blob/master/flexyform/embedded_form_with_progress_bar.html)
 
 [Embedded form without progress bar](https://github.com/quiddihub/dojono-form/blob/master/flexyform/embedded_form_without_progress_bar.html)
