@@ -1,117 +1,34 @@
-If the user wishes to import just the form whilst the main page contains the progress bar, they can use this option. For the import to work we will need to declare a <link rel="import">, similar to the one below:
+embedded form:
 
- ` <link rel="import" href="formimport.html"> `
+![An example of an embedded form](http://jack.dojono.co.uk/flexytechimages/embeddedform.jpg)
 
+Fig 1.1: An example of the embedded form
 
-here we can see that the html file that contains the form is now linked to the main page. The form is set into it's own form which has a ID which will allow us to call it later when we implement using JavaScript. An example of how the form looks like on it's own can be seen below:
-
-`
-
-  <form id="flexyForm" novalidate>
-
-  <div class="validation-container">
-
-    <input type="hidden" name="_key" value="">
-   
-    <input type="hidden" name="_ga_cookie" value="">
-    
-    <input type="hidden" name="_ga_code" value="UA-103972296-2">
-    
-    <input type="hidden" name="_redirect" value="loan-processing.html">
-    
-    <input type="hidden" name="_decline_path" value="http://qc1.link/decline-flexy">
-    
-    <input type="hidden" name="_failure_redirect" value="http://qc1.link/decline-flexy">
-   
-    <input type="hidden" name="_affiliate_id" value="Quiddi_091">
-  
-    <input type="hidden" name="_affiliate_sub_id" value="">
-    <input type="hidden" name="_site_domain" value="flexyfinance.co.uk">
-    <input type="hidden" name="_accept_location" value="application-success.html">
-    <input type="hidden" name="_reject_location" value="application-rejected.html">
-    <input type="text" name="first_name">
-    <input type="text" name="last_name">
-    <input type="text" name="address_street">
-    <input type="text" name="address_postcode">
-    <input type="email" name="email">
-    <input type="tel" name="phone">
-    <input type="tel" name="mobile">
-    <input type="text" name="validation_01" value="">
-    <input type="text" name="validation_02" value="">
-    </form>
-
+This version call's the form from a separate html file and embeds it into the main page as well having as a progress bar which is store in the header of the main file. For this version to work we need to link the external file that contains the form to the main page as a html import, this can be done through the HTML link href attribute that is found in the head attribute as seen in the example below:
 
 `
 
-For the import to work properly, we need to implement some JavaScript. This will be near the end of the page and will set up the file we will be importing from, as well as the  form id that we are calling as well as where the form will be implemented. An example of this can be seen below:
+<link rel="import" href="formhtml5.html">
+` This link will import the file and allow for the form to be included in the main form as a html import.
 
-`
-    
+If the user wishes to do any changes to the form they will need to go into the file that stores the html form. When this page is loaded up on it own a simple html form is shown. This file contains the main form which is embedded into the form id called 'flexyForm', if the user needs to do any changes to the form they will need to rework this file. An example of this could be decreasing and increasing how much money that the user can choose as well as increasing or decreasing the amount of months that the loan would need to be paid into.
 
-    <script>
+![form on its own](http://jack.dojono.co.uk/flexytechimages/filehtml5.jpg)
+Fig 1.2: the formhtml5 file when it is loaded on its own. As you can see it is a simple html file with no css styling
 
-    //selects the import to be implemented
-    
-    var link = document.querySelector('link[rel="import"]'); 
-    
-    //selects the flexyForm class
-    
-    var el = link.import.querySelector('#flexyForm');
-    
-    
-    //clones the element into formContainer div
-    
-    document.querySelector('#formContainer').appendChild(el);
+For the embedded form to work properly JavaScript will need to be implemented near the end of the file. This JavaScript will select the external file that will be imported, the class that needs to be imported as well as the
 
-    </script>
-
+that the element will be cloned into and where the user will see the form. Some examples of this can be seen below:
 `
 
-The header will contain the progress bar, this will show the user how much progress they made. An example of how the header will look like will be seen below can be seen below:
-
-`
-
- <header style="display: none;">
-
-      <div class="container">
-
-        <p class="progress-meter-text">Flexy Finance</p>
-
-      </div>
-
-      <div class="progress-wrap">
-
-        <div class="progress" role="progressbar" tabindex="0" aria-valuenow="20" aria-valuemin="0" aria-valuetext="25 percent" aria-valuemax="100">
-
-          <span class="progress-meter"></span>
-
-        </div>
-
-        <div class="progress-meter-info">
-
-          <div>
-
-
-            <p id="progress-percent" class="progress-meter-text"></p>
-
-          </div>
-
-          <div>
-
-            <p id="progress-step" class="progress-meter-text"></p>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </header>
-
-
-`
-
-
-
- 
- 
+<script>
+//selects the import to be implemented
+var link = document.querySelector('link[rel="import"]');
+//selects the flexyForm class
+var el = link.import.querySelector('#flexyForm');
+//clones the element into formContainer div
+document.querySelector('#formContainer').appendChild(el);
+</script>
+` 
+![JavaScript that will call the form import](http://jack.dojono.co.uk/flexytechimages/formembeddedjavascript.jpg)
+Fig 1.3: An example of the JavaScript that will implement the separate html form on to the main page
