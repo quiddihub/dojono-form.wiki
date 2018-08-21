@@ -5,17 +5,15 @@ This version not only calls the form from a separate html file, it will also cal
 
 Both the form and progress bar are separated into separate form with different id's in the file. The form id is again called 'flexyForm' while the progress bar is set in it's separate form element that is called 'progressbar' (this form element would be where you would implement changes for the progress bar, for example the name of the company who would be using the form), user should be aware that their cannot have the progress bar and the form in one form element as this has caused errors in the site before. An example of multiple form elements id's can be seen below:
 
-`
- <form id="progressBar" novalidate>
+`  <form id="progressBar" novalidate>  `
  
-  </form>
+`  </form> `  
  
-  <!--Form id that holds the form--> 
+` <!--Form id that holds the form-->  `
  
-  <form id="flexyForm" novalidate>
+` <form id="flexyForm" novalidate> `  
  
-  </form> 
-`
+` </form>  `  
 
 
 
