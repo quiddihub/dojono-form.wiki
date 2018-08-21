@@ -5,7 +5,7 @@ This version of the form sets up an Iframe that will call the form as well as th
 
 ```
 
-If the Iframe's is not supported by the user's browser , you might want to write a message that would alert the user that the Iframe can not be loaded due to this, the affiliate can implementing the following warning just below the Iframe
+If the Iframe is not supported by the user's browser , you might want to write an alert message that would alert the user that the Iframe can not be loaded due to this, the affiliate can implementing the following warning just below the Iframe
 
 ```
 
