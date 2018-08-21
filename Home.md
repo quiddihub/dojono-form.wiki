@@ -10,4 +10,4 @@ Index:
 
 [Iframe form with progress bar](https://github.com/quiddihub/dojono-form/wiki/IFrame-form-with-progress-bar)
 
-[https://github.com/quiddihub/dojono-form/wiki/IFrame-form-without-progress-bar](Iframe form without progress bar)
+(https://github.com/quiddihub/dojono-form/wiki/IFrame-form-without-progress-bar)[Iframe form without progress bar]
