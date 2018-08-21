@@ -9,7 +9,7 @@ The Quiddi form make use of a progress bar that allows the Applicant to see how 
 
 
 ## iframe
-It is possible to embed the form in an iframe on your website. There are a two options, import the form with or without a progress bar. 
+It is possible to embed the form in an IFrame on your website. There are two options, import the form with or without a progress bar. 
 
 ### iframe with progress bar
 
@@ -17,7 +17,11 @@ It is possible to embed the form in an iframe on your website. There are a two o
 
 [IFrame without progress bar](https://github.com/quiddihub/dojono-form/wiki/IFrame-form-without-progress-bar)
 
+## Embedded
+It is possible to import certain form element onto your website. There are three options, import the form on its own from a separate file, import both the form and progress bar from a separate file. As well as a option which imports the form and removes the progress bar from the header  
 
+
+ 
 ### Embedded
 
 [embedded form](https://github.com/quiddihub/dojono-form/wiki/embedded-form)
