@@ -24,5 +24,6 @@ As the progress bar is removed, user will need to be aware that the header needs
 
 ![embedded form without header](http://jack.dojono.co.uk/flexytechimages/embeddednoheader.jpg)
 
+An example of the code with the removal of the header
 
  
