@@ -1,4 +1,4 @@
-This option will call the form from a separate file, however the progress bar is removed from the header. For the form to be imported onto the main page you need to declare a that is similar to the one seen below:
+This option will call and import the form from a separate file, however the progress bar is removed from the header. For the form to be imported onto the main page you need to declare a that is similar to the one seen below:
 
 ```
  <link rel="import" href="formhtml5.html"> 
