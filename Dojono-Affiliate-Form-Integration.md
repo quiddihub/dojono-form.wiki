@@ -2,7 +2,7 @@
 This guide documents the process of implementing the Quiddi Affiliate Form. The implementation takes a number of forms. Your choice of implementation depends on prevailing conditions and preferences. We broadly offer two main categories of implementation; iframe and embedded.
 
 ## Version:
-These forms are version 0.1 and can be subjected to change
+All forms are currently on version 0.1 and can be subjected to potential changes and bug remvoals
 
 ## Concepts
 Before proceeding with this guide there are a number of concepts the designer and developer need to be aware of.
