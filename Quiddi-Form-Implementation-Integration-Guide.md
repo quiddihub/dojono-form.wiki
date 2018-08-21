@@ -6,6 +6,11 @@ This guide describes the technical integration for the multiple types of Quiddi 
 
 This document is currently on version 0.1 and can be subjected to potential changes. 
 
+# Notes: 
+
+Please be aware that all the embedded forms will need to have JavaScript implemented to allow the form and the progress bar to be called on to the main page. The IFrame options will need to have two files, one in which contains both the form and the progress bar. While one will only contain the form with the progress bar removed. 
+
+
 # Products:
 
 They are multiple ways to implement the form onto a site page, they are:
@@ -20,5 +25,4 @@ They are multiple ways to implement the form onto a site page, they are:
 
 5) [IFrame form without progress bar](https://github.com/quiddihub/dojono-form/wiki/IFrame-form-without-progress-bar) - this option will call a form (which has the progress bar removed) from a separate form and then implement it into a IFrame on the main page . 
 
-Please be aware that most of these options will need to have JavaScript implemented to allow the form and the progress bar to be implemented on the main page.
 
