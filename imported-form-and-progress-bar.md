@@ -3,7 +3,7 @@ This version not only calls the form from a separate html file, it will also cal
 ` <link rel="import" href="formandprogress.html"> `
 
 
-Both the form and progress bar are separated into separate form with different id's in the file. The form id is again called 'flexyForm' while the progress bar is set in it's separate form element that is called 'progressbar' (this form element would be where you would implement changes for the progress bar, for example the name of the company who would be using the form), affiliates should be aware that their cannot have the progress bar and the form in one form element as this has caused errors in the site before.  An example of this can be seen below
+Both the form and progress bar are separated into separate form with different id's. The form id is again called 'flexyForm' while the progress bar is set in it's separate form element that is called 'progressbar' (this form element would be where you would implement changes for the progress bar, for example the name of the company who would be using the form), affiliates should be aware that their cannot have the progress bar and the form in one form element as this has caused errors in the site before.  An example of this can be seen below
 
 
 
