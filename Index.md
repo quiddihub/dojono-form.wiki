@@ -7,7 +7,7 @@
 
 [form that contains progress bar](https://github.com/quiddihub/dojono-form/blob/master/flexyform/form_that_contains_progress_bar.html)
 
-[https://github.com/quiddihub/dojono-form/blob/master/flexyform/form_without_progress_bar.html](form without progress bar)
+(https://github.com/quiddihub/dojono-form/blob/master/flexyform/form_without_progress_bar.html)[form without progress bar]
 
 [iframe with progress bar](https://github.com/quiddihub/dojono-form/blob/master/flexyform/iframe_with_progress_bar.html)
 
@@ -15,7 +15,7 @@
 
 [Loan processing page](https://github.com/quiddihub/dojono-form/blob/master/flexyform/loan_processing.html)
 
-[https://github.com/quiddihub/dojono-form/blob/master/flexyform/page_that-call_form_with_progress_bar.html](page that call form and progress bar )
+(https://github.com/quiddihub/dojono-form/blob/master/flexyform/page_that-call_form_with_progress_bar.html)[page that call form and progress bar]
 
 [font files](https://github.com/quiddihub/dojono-form/tree/master/assets/fonts)
 
