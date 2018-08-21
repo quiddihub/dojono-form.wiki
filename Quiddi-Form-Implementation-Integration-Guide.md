@@ -12,15 +12,13 @@ They are multiple ways to implement the form onto a site page, they are:
 
 1) embedded form - which calls the form from a separate html file and embeds it into the main page as a html import
 
-2) embedded form no progress bar - which call the form from a separate html file and embeds it into the main page as a html import, the main page does not contain a progress bar or header.  
+2)[embedded form no progress bar](https://github.com/quiddihub/dojono-form/wiki/imported-form-without-progress-bar) - which call the form from a separate html file and embeds it into the main page as a html import, the main page does not contain a progress bar or header.  
 
-3) embedded form and progress bar - which calls both the embedded form and progress bar from a separate file and embeds it into the main page 
+3) [embedded form and  embedded progress bar](https://github.com/quiddihub/dojono-form/wiki/imported-form-and-progress-bar) - which calls both the embedded form and progress bar from a separate file and embeds it into the main page 
 
-4) embedded progress bar - which calls the progress bar from a separate form and embed it into the whilst having the form placed into the main file. 
+4) [https://github.com/quiddihub/dojono-form/wiki/IFrame-form-with-progress-bar](IFrame form with progress bar) - which calls a form contain a progress bar from a separate html file and then loads it into the Iframe form (this option will not work on all browsers).
 
-5) Iframe form with progress bar - which calls a form contain a progress bar from a separate html file and then loads it into the Iframe form (this option will not work on all browsers).
-
-6) Iframe form without progress bar - which calls a form without a progress bar from a separate html file and then loads it into the Iframe form (this option will not work on all browsers).
+5) [IFrame form without progress bar](https://github.com/quiddihub/dojono-form/wiki/IFrame-form-without-progress-bar) - which calls a form without a progress bar from a separate html file and then loads it into the Iframe form (this option will not work on all browsers).
 
 Please be aware that most of these forms will need to have JavaScript implemented to allow the form and the progress bar to be implemented on the main page.
 
