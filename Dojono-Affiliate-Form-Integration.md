@@ -17,7 +17,7 @@ It is possible to embed the form in an IFrame on your website. There are two opt
 ### IFrame notes:
 The IFrame options will need to have two files, one in which contains both the form and the progress bar. While one will only contain the form with the progress bar removed.
 
-### iframe with progress bar
+### IFrames
 
 [Iframe form with progress bar](https://github.com/quiddihub/dojono-form/wiki/IFrame-form-with-progress-bar)
 
