@@ -7,7 +7,12 @@ Both the form and progress bar are separated into separate form with different i
 
 `````
 //selects the flexyForm class var el = link.import.querySelector('#flexyForm'); 
-var progressel = link.import.querySelector('#progressBar'); //clones the element into formContainer div document.querySelector('#formContainer').appendChild(el); document.querySelector('#ProgressContainer').appendChild(progressel);
+
+var progressel = link.import.querySelector('#progressBar'); //clones the element into formContainer div 
+
+document.querySelector('#formContainer').appendChild(el); 
+
+document.querySelector('#ProgressContainer').appendChild(progressel);
 
 `````
 
