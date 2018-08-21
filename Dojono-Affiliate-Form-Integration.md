@@ -1,0 +1,31 @@
+# Getting Started
+This guide documents the process of implementing the Quiddi Affiliate Form. The implementation takes a number of forms. Your choice of implementation depends on prevailing conditions and preferences. We broadly offer two main categories of implementation; iframe and embedded.
+
+## Concepts
+Before proceeding with this guide there are a number of concepts the designer and developer need to be aware of.
+
+### Progress bar
+The Quiddi form make use of a progress bar that allows the Applicant to see how far they have progressed through the application process. It is specially crafted to show progress in an inverse exponential scale, highlighting the User's investment in the process, reducing the likelihood of an Applicant abandoning the process once they have started.
+
+### iframe
+### Embedded
+
+## iframe
+It is possible to embed the form in an iframe on your website. There are a two options, import the form with or without a progress bar. 
+
+### iframe with progress bar
+
+[Iframe form with progress bar](https://github.com/quiddihub/dojono-form/wiki/IFrame-form-with-progress-bar)
+
+[IFrame without progress bar](https://github.com/quiddihub/dojono-form/wiki/IFrame-form-without-progress-bar)
+
+
+### Embedded
+
+[embedded form](https://github.com/quiddihub/dojono-form/wiki/embedded-form)
+
+[embedded form as well as progress bar](https://github.com/quiddihub/dojono-form/wiki/imported-form-and-progress-bar)
+
+????
+
+[import form without progress bar](https://github.com/quiddihub/dojono-form/wiki/imported-form-without-progress-bar)
