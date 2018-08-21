@@ -30,7 +30,7 @@ embedded form:
 
 >Fig 1.1: An example of the embedded form
 
-This version call's the form from a separate html file and embeds it into the main page as well having as a progress bar which is store in the header of the main file. For this version to work we need to link the external file that contains the form to the main page as a html import, this can be done through the HTML link href attribute that is found in the head attribute:
+This version call's the form from a separate html file and embeds it into the main page as well having as a progress bar which is store in the header of the main file. For this version to work we need to link the external file that contains the form to the main page as a html import, this can be done through the HTML link href attribute that is found in the head attribute as seen in the example below:
 
 `
 
