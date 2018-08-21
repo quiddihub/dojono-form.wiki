@@ -1,4 +1,4 @@
-Welcome to the dojono-form wiki, this wiki will show affiliates how to implement the multiple types of the dojono-forms. Links to all files as well as a link to the technical guide on how to embedded the forms can be seen below
+Welcome to the dojono-form wiki, this wiki will show affiliates how to implement the multiple types of dojono-forms. Links to all files as well as a well as a technical guide on how to embedded them can be seen below
 
 Index:
 
