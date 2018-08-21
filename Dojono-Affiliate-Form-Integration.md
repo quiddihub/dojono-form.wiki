@@ -39,4 +39,4 @@ Please be aware that all the embedded forms will need to have JavaScript impleme
 
 ????
 
-[imported form with progress bar removed](https://github.com/quiddihub/dojono-form/wiki/imported-form-with-progress-bar-removed)- this option will call the form from and separate file and then import it into a chosen document element, the header and progress bar has been removed
+[imported form with progress bar removed](https://github.com/quiddihub/dojono-form/wiki/imported-form-with-progress-bar-removed)- this option will call the form from a separate file and then import it into a chosen document element, the header and progress bar has been removed from the main page.
