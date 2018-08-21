@@ -1,4 +1,5 @@
-[https://github.com/quiddihub/dojono-form/blob/master/flexyform/embedded_form_with_progress_bar.html](embedded form with progress bar)
+
+[Embedded form with progress bar](https://github.com/quiddihub/dojono-form/blob/master/flexyform/embedded_form_with_progress_bar.html)
 
 [Embedded form without progress bar](https://github.com/quiddihub/dojono-form/blob/master/flexyform/embedded_form_without_progress_bar.html)
 
