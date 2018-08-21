@@ -30,4 +30,4 @@ It is possible to import certain form element onto your website. There are three
 
 ????
 
-[import form without progress bar](https://github.com/quiddihub/dojono-form/wiki/imported-form-without-progress-bar)
+[imported form with progress bar removed](https://github.com/quiddihub/dojono-form/wiki/imported-form-with-progress-bar-removed)
