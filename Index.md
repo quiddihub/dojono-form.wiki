@@ -9,7 +9,7 @@
 
 (https://github.com/quiddihub/dojono-form/blob/master/flexyform/form_without_progress_bar.html)[form without progress bar]
 
-[iframe with progress bar](https://github.com/quiddihub/dojono-form/blob/master/flexyform/iframe_with_progress_bar.html)
+(iframe with progress bar)[https://github.com/quiddihub/dojono-form/blob/master/flexyform/iframe_with_progress_bar.html]
 
 [https://github.com/quiddihub/dojono-form/blob/master/flexyform/iframe_form_without_progress_bar.html](iframe without progress bar)
 
