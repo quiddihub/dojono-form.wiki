@@ -1,4 +1,4 @@
-This version is exactly like the other import form, however the main change is the removal of a progress bar that was placed into the main page header as well as the header itself. For the form to be imported onto the main page you need to declare a that is similar to the one seen below:
+This version is exactly like the other import form, however the main change is the removal of a progress bar that was placed in the header. For the form to be imported onto the main page you need to declare a that is similar to the one seen below:
 
 ```
  <link rel="import" href="formhtml5.html"> 
