@@ -27,7 +27,7 @@ The IFrame options will need to have two files, one in which contains both the f
 It is possible to import certain form elements onto your website. There are three options, A version which will import the form on its own from a separate file, A version which will import both the form and progress bar from a separate file. As well as a option which imports the form and removes the progress bar from the header  
 
 ### Embedded notes:
-Please be aware that all the embedded forms will need to have JavaScript implemented to allow the form and the progress bar to be called on to the main page.
+Please be aware that all the embedded forms will need to have JavaScript implemented to allow the form and the progress bar to be called on to the main page. This implementation we need to happen near the end of the page
 
  
 ### Embedded
