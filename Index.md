@@ -7,15 +7,15 @@
 
 [form that contains progress bar](https://github.com/quiddihub/dojono-form/blob/master/flexyform/form_that_contains_progress_bar.html)
 
-(https://github.com/quiddihub/dojono-form/blob/master/flexyform/form_without_progress_bar.html)[form without progress bar]
+[form without progress bar](https://github.com/quiddihub/dojono-form/blob/master/flexyform/form_without_progress_bar.html)
 
 [iframe with progress bar](https://github.com/quiddihub/dojono-form/blob/master/flexyform/iframe_with_progress_bar.html)
 
-[https://github.com/quiddihub/dojono-form/blob/master/flexyform/iframe_form_without_progress_bar.html](iframe without progress bar)
+[Iframe without progress bar](https://github.com/quiddihub/dojono-form/blob/master/flexyform/iframe_form_without_progress_bar.html)
 
 [Loan processing page](https://github.com/quiddihub/dojono-form/blob/master/flexyform/loan_processing.html)
 
-(https://github.com/quiddihub/dojono-form/blob/master/flexyform/page_that-call_form_with_progress_bar.html)[page that call form and progress bar]
+[page that calls form and progress bar](https://github.com/quiddihub/dojono-form/blob/master/flexyform/page_that-call_form_with_progress_bar.html)
 
 [font files](https://github.com/quiddihub/dojono-form/tree/master/assets/fonts)
 
@@ -23,7 +23,7 @@
 
 [icons.woff file](https://github.com/quiddihub/dojono-form/blob/master/assets/fonts/icons.woff)
 
-[https://github.com/quiddihub/dojono-form/blob/master/assets/fonts/icons.woff2](icons.woff2 file)
+[icons.woff2 file](https://github.com/quiddihub/dojono-form/blob/master/assets/fonts/icons.woff2)
 
 [app.js file](https://github.com/quiddihub/dojono-form/blob/master/assets/js/app.js)
 
@@ -33,4 +33,4 @@
 
 [manifest json file](https://github.com/quiddihub/dojono-form/blob/master/assets/img/manifest.json)
 
-(https://github.com/quiddihub/dojono-form/blob/master/assets/img/norton-ssl.svg)[norton-ssl file]
+[norton-ssl file](https://github.com/quiddihub/dojono-form/blob/master/assets/img/norton-ssl.svg)
