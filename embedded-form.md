@@ -14,7 +14,7 @@ This option will call the form from a separate html file and import it into the 
 
 This link will import the file and allow for the form to be included in the main form as a html import.
 
-If the user wishes to do any changes to the form they will need to go into the file that stores the html form. When this page is loaded up on it own a simple html form is shown. This file contains the main form which is embedded into the form id called 'flexyForm', if the user needs to do any changes to the form they will need to rework this file. An example of this could be decreasing and increasing how much money that the user can choose as well as increasing or decreasing the amount of months that the loan would need to be paid into.
+If the user wishes to do any changes to the form they will need to go into the file that stores the html form. When this page is loaded up on it own a simple html form is shown. This file contains the main form which is embedded into the form id called 'flexyForm'.
 
 ![form on its own](http://jack.dojono.co.uk/flexytechimages/filehtml5.jpg)
 Fig 1.2: the formhtml5 file when it is loaded on its own. As you can see it is a simple html file with no css styling
