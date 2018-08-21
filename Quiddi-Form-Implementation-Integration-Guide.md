@@ -10,7 +10,7 @@ This document is currently on version 0.1 and can be subjected to potential chan
 
 They are multiple ways to implement the form onto a site page, they are:
 
-1) [https://github.com/quiddihub/dojono-form/wiki/embedded-form](embedded form) - which calls the form from a separate html file and embeds it into the main page as a html import
+1) (https://github.com/quiddihub/dojono-form/wiki/embedded-form)[embedded form] - which calls the form from a separate html file and embeds it into the main page as a html import
 
 2) [embedded form no progress bar](https://github.com/quiddihub/dojono-form/wiki/imported-form-without-progress-bar) - which call the form from a separate html file and embeds it into the main page as a html import, the main page does not contain a progress bar or header.  
 
