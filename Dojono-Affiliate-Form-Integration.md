@@ -7,8 +7,6 @@ Before proceeding with this guide there are a number of concepts the designer an
 ### Progress bar
 The Quiddi form make use of a progress bar that allows the Applicant to see how far they have progressed through the application process. It is specially crafted to show progress in an inverse exponential scale, highlighting the User's investment in the process, reducing the likelihood of an Applicant abandoning the process once they have started.
 
-### iframe
-### Embedded
 
 ## iframe
 It is possible to embed the form in an iframe on your website. There are a two options, import the form with or without a progress bar. 
