@@ -24,3 +24,9 @@ For the form and the progress bar to be implemented properly we will again need 
   var link = document.querySelector('link[rel="import"]'); 
 
 ```
+
+We will also need to create some javascript elements that will call and import the #flexyform element as well as an element that will call the #progressbar. After this we need to set up two queryselects that will chose the location that the form and progress bar will be placed in. An example of this can be seen below:
+
+``````
+//selects the flexyForm class var el = link.import.querySelector('#flexyForm'); var progressel = link.import.querySelector('#progressBar'); //clones the element into formContainer div document.querySelector('#formContainer').appendChild(el); document.querySelector('#ProgressContainer').appendChild(progressel);
+``````
