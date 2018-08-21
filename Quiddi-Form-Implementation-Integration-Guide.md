@@ -6,10 +6,6 @@ This guide describes the technical integration for the multiple types of Quiddi 
 
 This document is currently on version 0.1 and can be subjected to potential changes. 
 
-# Notes: 
-
-
-
 # Products:
 
 They are multiple ways to implement the form onto a site page, they are:
