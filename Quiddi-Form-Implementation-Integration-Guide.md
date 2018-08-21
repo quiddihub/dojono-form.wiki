@@ -8,7 +8,7 @@ This document is currently on version 0.1 and can be subjected to potential chan
 
 # Notes: 
 
-Please be aware that all the embedded forms will need to have JavaScript implemented to allow the form and the progress bar to be called on to the main page. The IFrame options will need to have two files, one in which contains both the form and the progress bar. While one will only contain the form with the progress bar removed. 
+Please be aware that all the embedded forms will need to have JavaScript implemented to allow the form and the progress bar to be called on to the main page. 
 
 
 # Products:
