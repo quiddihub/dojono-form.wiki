@@ -20,7 +20,9 @@ This will the form to be imported into the main page. Again you need to implemen
 
 this will again select the page that contains the import we want, as well as choose what element we want to implement. As well as where the import will be stored. 
 
-As the progress bar is removed, user will need to be aware that the header needs to be remove as well so that a small visual bug of an empty header that appear when users start entering details.
+As the progress bar is removed, user will need to be aware that the header needs to be remove as well so that a small visual bug of an empty header that appear when users start entering details. An example of a removed header can be seen below.
+
+![embedded form without header](http://jack.dojono.co.uk/flexytechimages/embeddednoheader.jpg)
 
 
  
