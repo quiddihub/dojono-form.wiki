@@ -1,5 +1,5 @@
 # Getting Started
-This guide documents the process of implementing the Quiddi Affiliate Form. The implementation utilises a [HTML import](https://developer.mozilla.org/en-US/docs/Web/Web_Components/HTML_Imports) and [Web Components](https://www.webcomponents.org/) to embed the form anywhere in a web page.
+This guide documents the process of implementing the Quiddi Affiliate Form. The implementation utilises a [HTML import](https://developer.mozilla.org/en-US/docs/Web/Web_Components/HTML_Imports) and [Web Components](https://www.webcomponents.org/) to embed the form in your web page.
 
 ## Version:
 All forms are currently on version 0.1 and can be subjected to potential changes and bug removals
@@ -8,27 +8,12 @@ All forms are currently on version 0.1 and can be subjected to potential changes
 Before proceeding with this guide there are a number of concepts the designer and developer need to be aware of.
 
 ### Design
-The Flexy Form is a lightweight mobile-first web component that is designed to be a fullscreen, standalone ,distraction free web application for the end user. To facilitate this concept it is recommended that the form is the only element included on the page.
+The Flexy Form is a lightweight mobile-first web component that is designed to be a fullscreen, standalone, distraction free web application. To provide a distraction free user experience it is recommended that the form is the only element included on the page.
 
-### Branding
-The web component provides three elements enabling affiliates customise and brand the form to match their website design: -
+### HTML Imports
+HTML imports is a technology that allows you to include HTML documents within other HTML documents. This has a number of benefits, including the ability to create a bundle of HTML, CSS, and JavaScript code that can be shared with other applications on the web. The Flexy Form HTML import is bundled with all the necessary assets to get it working and only requires one additional Javascript file to initialise and embed the form on the page.
 
-- Brand Name
-- Logo
-- Colour Scheme
-
-The implementation of this elements is covered in the How To section below.
-
-### Progress bar
-The Quiddi form make use of a progress bar that allows the Applicant to see how far they have progressed through the application process. It is specially crafted to show progress in an inverse exponential scale, highlighting the User's investment in the process, reducing the likelihood of an Applicant abandoning the process once they have started.
-
-### Form Versions
-The form can be imported into your host page with or without the progress bar and are available in English and Polish. The relevant file names are: -
-
-- en-form-progress.html
-- en-form-no-progress.html
-- pl-form-progress.html
-- pl-form-no-progress.html
+Whilst it’s possible to achieve this using AJAX or Iframes, HTML imports provide a much cleaner way to load self-contained components into your web pages. 
 
 ## How to Set Up Your Page
 Setting up your page to host the embedded form requires three elements to be added to the page: -
@@ -42,7 +27,9 @@ Setting up your page to host the embedded form requires three elements to be add
 ### HTML Import Link
 The import link contains the URL of the affiliate form and should be placed in the head of the page.
 
-`<link rel="import" href="/embed/pl-form-progress.html">`
+```HTML 
+<link rel="import" href="/embed/pl-form-progress.html">
+```
 
 There are four versions of the form can be imported into your host page. Either with or without the progress bar and are available in English and Polish. The relevant file names are: -
 
