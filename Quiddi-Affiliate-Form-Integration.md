@@ -1,39 +1,71 @@
 # Getting Started
-This guide documents the process of implementing the Quiddi Affiliate Form. The implementation takes a number of forms. Your choice of implementation depends on prevailing conditions and preferences. We broadly offer two main categories of implementation; iframe and embedded.
+This guide documents the process of implementing the Quiddi Affiliate Form. The implementation utilises a [HTML import](https://developer.mozilla.org/en-US/docs/Web/Web_Components/HTML_Imports) and [Web Components](https://www.webcomponents.org/) to embed the form anywhere in a web page.
 
 ## Version:
-All forms are currently on version 0.1 and can be subjected to potential changes and bug remvoals
+All forms are currently on version 0.1 and can be subjected to potential changes and bug removals
 
 ## Concepts
 Before proceeding with this guide there are a number of concepts the designer and developer need to be aware of.
 
+### Design
+The Flexy Form is a lightweight mobile-first web component that is designed to be a fullscreen, standalone ,distraction free web application for the end user. To facilitate this concept it is recommended that the form is the only element included on the page.
+
+### Branding
+The web component provides three elements enabling affiliates customise and brand the form to match their website design: -
+
+- Brand Name
+- Logo
+- Colour Scheme
+
+The implementation of this elements is covered in the How To section below.
+
 ### Progress bar
 The Quiddi form make use of a progress bar that allows the Applicant to see how far they have progressed through the application process. It is specially crafted to show progress in an inverse exponential scale, highlighting the User's investment in the process, reducing the likelihood of an Applicant abandoning the process once they have started.
 
+### Form Versions
+The form can be imported into your host page with or without the progress bar and are available in English and Polish. The relevant file names are: -
 
-## iframe
-It is possible to embed the form in an IFrame on your website. There are two options, import the form with or without a progress bar. 
+- en-form-progress.html
+- en-form-no-progress.html
+- pl-form-progress.html
+- pl-form-no-progress.html
 
-### IFrame notes:
-The IFrame options will need to have two files, one in which contains both the form and the progress bar. While one will only contain the form with the progress bar removed.
+## How to Set Up Your Page
+Setting up your page to host the embedded form requires three elements to be added to the page: -
 
-### IFrames
+- HTML Import Link (document head)
+- Custom HTML Element (document body)
+- Javascript File (before the closing body tag)
 
-[Iframe form with progress bar](https://github.com/quiddihub/dojono-form/wiki/IFrame-form-with-progress-bar) - this option will call the form and progress bar and place it into the iframe.
+![basic html import setup](https://github.com/quiddihub/dojono-form/blob/master/wiki-images/client_layout_html_dojono_form_development.png)
 
-[IFrame without progress bar](https://github.com/quiddihub/dojono-form/wiki/IFrame-form-without-progress-bar) - this option will call the form on its own and place it into the iframe. The progress bar is removed from the file as well.
+### HTML Import Link
+The import link contains the URL of the affiliate form and should be placed in the head of the page.
 
-## Embedded
-It is possible to import certain form elements onto your website. There are three options, A version which will import the form on its own from a separate file, A version which will import both the form and progress bar from a separate file. As well as a option which imports the form and removes the progress bar from the header  
+`<link rel="import" href="/embed/pl-form-progress.html">`
 
-### Embedded notes:
-Please be aware that all the embedded forms will need to have JavaScript implemented to allow the form and the progress bar to be called on to the main page. This implementation we need to happen near the end of the page
+There are four versions of the form can be imported into your host page. Either with or without the progress bar and are available in English and Polish. The relevant file names are: -
 
- 
-### Embedded
+- en-form-progress.html
+- en-form-no-progress.html
+- pl-form-progress.html
+- pl-form-no-progress.html
 
-[embedded form](https://github.com/quiddihub/dojono-form/wiki/embedded-form) - this option will call the form from a separate file and import it into a chosen document element. This option will also embed the progress bar from a into the header. 
+### Custom HTML Element
+The custom HTML element should be placed within the body of the page and is constructed as:
 
-[embedded form as well as progress bar](https://github.com/quiddihub/dojono-form/wiki/imported-form-and-progress-bar) - this option will call the form from a separate file and import it into a chosen document element, it will also call the progress bar and will place it into the it into the header. 
+```HTML
+<flexy-form></flexy-form>
+```
 
-[imported form with progress bar removed](https://github.com/quiddihub/dojono-form/wiki/imported-form-with-progress-bar-removed)- this option will call the form from a separate file and then import it into a chosen document element, the header and progress bar has been removed from the main page.
+There are three attributes that can be added to the element to provide customised branding of the form. Enabling affiliates customise and brand the form to match their website design: -
+
+- **Brand** - This is the name of your brand/site and will appear as the `h1` tag of the landing page (if no logo is provided) and will also be used in the progress bar text.
+- **Logo** - URL to your logo image file (the max height of the displayed logo will be 80px so a height of 160px is recommended for the file ensuring that it displays correctly on retina devices). If the logo isn't provided the brand name will be used in its place (see above).
+- **Colour** - There are three alternative colour schemes to choose from
+
+These attributes can be added to the `flexy-form` element as follows:
+
+```HTML
+<flexy-form brand="MY BRAND" logo="/assets/img/logo.svg" colour="turquoise"></flexy-form>
+```
