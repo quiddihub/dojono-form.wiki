@@ -63,7 +63,7 @@ These attributes can be added to the `flexy-form` element as follows:
 ```HTML
 <flexy-form brand="MY BRAND" logo="/assets/img/logo.svg" colour="turquoise"></flexy-form>
 ```
-**N.B. You can also create your own custom css, which is covered in [Customising and Branding the Flexy Form](https://github.com/quiddihub/dojono-form/wiki/Customising-and-Branding-the-Flexy-Form)**
+**N.B. You can also create your own custom css, which is covered in [Custom CSS](#custom-css)**
 
 ### 3. Javascript
 There is only one javascript file that is required to embed the form and it needs to be placed before the closing `</body>` tag. The script will detect the browsers ability to render HTML imports and load any additional polyfills required.
