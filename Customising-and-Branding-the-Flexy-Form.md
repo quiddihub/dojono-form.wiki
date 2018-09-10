@@ -1,5 +1,5 @@
 ## Custom CSS
-You can override the form styling by adding a custom local css stylesheet to the `head` of the page. The stylesheet to customise the form must be placed below the HTML import link as shown below.
+Overriding the default form styling can be achieved by adding a custom local css stylesheet to the `head` of the page. The stylesheet **must be placed below the HTML import link** as shown below.
 
 ```HTML
 <head>
@@ -10,7 +10,7 @@ You can override the form styling by adding a custom local css stylesheet to the
 </head>
 ```
 
-You can override the defined styles for individual elements by using the `#form-template` selector to target the element you want to change.
+To override the defined styles for individual elements use the `#form-template` selector to target the element you want to change.
 
 ```CSS
 body {
