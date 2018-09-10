@@ -49,7 +49,7 @@ The custom HTML element should be placed within the body of the page and is cons
 <flexy-form></flexy-form>
 ```
 
-There are three attributes that can be added to the element to provide customised branding of the form. Enabling affiliates customise and brand the form to match their website design: -
+There are three attributes that can be added to the element to provide customised branding of the form. This enables affiliates to customise and brand the form to match their website design: -
 
 - **Brand** - This is the name of your brand/site and will appear as the `h1` tag of the landing page (if no logo is provided) and will also be used in the progress bar text.
 - **Logo** - URL to your logo image file (the max height of the displayed logo will be 80px so a height of 160px is recommended for the file ensuring that it displays correctly on retina devices). If the logo isn't provided the brand name will be used in its place (see above).
